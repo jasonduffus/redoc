@@ -87,7 +87,7 @@
     "@typescript-eslint/parser": "^5.55.0",
     "beautify-benchmark": "^0.2.4",
     "conventional-changelog-cli": "^3.0.0",
-    "copy-webpack-plugin": "^9.0.0",
+    "copy-webpack-plugin": "^14.0.0",
     "core-js": "^3.13.1",
     "css-loader": "^5.2.6",
     "cypress": "^13.8.1",
